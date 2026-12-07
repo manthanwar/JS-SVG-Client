@@ -147,7 +147,7 @@ data.navMenu = [
     target: '_blank'
    },
    {
-    link: 'Intelligent Healthcare',
+    link: 'Smart Health',
     page: 'Intelligent Healthcare - AI Ready HL7 FHIR',
     href: 'demo-health.html'
    }
