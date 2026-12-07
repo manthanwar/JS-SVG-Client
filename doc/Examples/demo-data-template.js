@@ -164,12 +164,12 @@ data.navMenu = [
     href: 'demo-pub-branding.html'
    },
    {
-    link: 'Certificates and Awards',
+    link: 'Certificates',
     page: 'Certificates and Awards',
     href: 'demo-pub-certificate.html'
    },
    {
-    link: 'Document Automation',
+    link: 'Smart Documents',
     page: 'Document Automation',
     href: 'demo-pub-doc-automation.html'
    }
